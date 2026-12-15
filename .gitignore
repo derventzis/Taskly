@@ -1,6 +1,7 @@
+# Secrets
 .env
-.env.example
 
+# General
 todo.db
 *.db
 
@@ -9,3 +10,6 @@ __pycache__/
 *.pyc
 venv/
 .venv/
+
+# Claude Code
+CLAUDE.md

@@ -1,2 +1,4 @@
 discord.py>=2.4
 python-dotenv>=1.0
+# zoneinfo has no IANA database on Windows or slim/alpine containers
+tzdata>=2024.1
